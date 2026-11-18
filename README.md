@@ -36,13 +36,14 @@ A collection of Hack The Box Sherlocks I have worked through while learning and 
 | --- | --- |
 | [Detroit Becomes Human (Hard)](DFIR/Detroit-Becomes-Human-(Hard)/) | `DFIR`, `Windows Forensics`, `KAPE`, `Edge History`, `SQLite`, `$MFT`, `Chainsaw`, `MSI Installer` |
 | [Frosted (Hard)](DFIR/Frosted-(Hard)/) | `DFIR`, `Container Forensics`, `CRIU`, `Linux`, `Network Connections`, `JWT`, `Kubernetes` |
-| [Holmes 2025 4; The Tunnel Without Walls](DFIR/Holmes-2025-4-The-Tunnel-Without-Walls-(Hard)/) | `DFIR`, `Linux Memory Forensics`, `Volatility`, `CRIU`, `Rootkit`, `Credential Analysis` |
+| [Holmes 2025 4; The Tunnel Without Walls (Hard)](DFIR/Holmes-2025-4-The-Tunnel-Without-Walls-(Hard)/) | `DFIR`, `Linux Memory Forensics`, `Volatility`, `CRIU`, `Rootkit`, `Credential Analysis` |
 | [Stonks (Insane)](DFIR/Stonks-(Insane)/) | `DFIR`, `Windows Forensics`, `NTFS`, `Data Deduplication`, `File Recovery`, `Autopsy`, `FTK Imager`, `HxD`, `Dedup Explorer` |
 | [SillyEli (Hard)](DFIR/SillyEli-(Hard)/) | `DFIR`, `Windows Artifacts`, `Registry Forensics`, `Browser Forensics`, `Timeline Analysis` |
 | [Streamer (Hard)](DFIR/Streamer-(Hard)/) | `DFIR`, `Windows Forensics`, `Event Logs`, `Registry`, `Timeline Analysis` |
 | [VelvetThrone (Hard)](DFIR/VelvetThrone-(Hard)/) | `DFIR`, `Okta`, `Sysmon`, `RC4`, `C2 Analysis`, `DNS`, `SharePoint` |
 | [Email_Analysis (Medium)](SOC/Email-Analysis-(Medium)/) | `SOC`, `Email Analysis`, `Phishing`, `Thunderbird`, `VirusTotal`, `SHA-256` |
 | [Holmes 2025 2-The Watchman's Residue (Medium)](SOC/Holmes-2025-2-The-Watchman-s-Residue-(Medium)/) | `SOC`, `DFIR`, `Wireshark`, `PCAP`, `TeamViewer`, `KAPE`, `USN Journal`, `Persistence` |
+
 
 
 
