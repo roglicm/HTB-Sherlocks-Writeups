@@ -126,7 +126,7 @@ This answer can be observed in the same evidence from Question 5.
 
 Since the question says that the attacker installed a tool for persistence that requires no end-user involvement, we can assume that the attacker installed the tool for persistence and closed the session because it requires no end-user involvement. Because of that assumption I skipped this question and did Question 9 first.
 
-I now knew that the session ended on '2026-07-07 09:56:56' (from Question 9). In the 'Event Logs' folder created by 'gkape.exe', I opened the event-log CSV file in Timeline Explorer. I sorted by time ascending and searched for the keyword 'installed'. I looked just before '2026-07-07 09:56:56'.
+Now, I know that the session ended on '2026-07-07 09:56:56' (from Question 9). In the 'Event Logs' folder created by 'gkape.exe', I opened the event-log CSV file in Timeline Explorer. I sorted by time ascending and searched for the keyword 'installed'. I looked just before '2026-07-07 09:56:56'.
 
 ![Evidence](images/Pasted%20image%2020261210212606.png)
 
