@@ -4,7 +4,7 @@
 
 A collection of Hack The Box Sherlocks I have worked through while learning and practicing cybersecurity. I document my investigative approach, findings, and the techniques I use in each writeup. This repository is both a personal learning log and a resource for anyone exploring similar challenges.
 
-| **9** Sherlocks completed | **2** tracks | **20+** tools explored |
+| **11** Sherlocks completed | **2** tracks | **20+** tools explored |
 | --- | --- | --- |
 | DFIR and SOC | Forensics and security operations | See the tools section below |
 
